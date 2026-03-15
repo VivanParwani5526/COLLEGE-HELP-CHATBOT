@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI College Assistant</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+
+<div class="chat-wrapper">
+
+<div class="chat-header">
+🤖 AI College Assistant
+</div>
+
+<div id="chatbox" class="chatbox">
+<div class="bot-message">Hello! I'm your college assistant. Ask me about exams, timetable, assignments or faculty.</div>
+</div>
+
+<div class="chat-input-area">
+
+<input 
+type="text" 
+id="userInput" 
+placeholder="Type your question..."
+onkeypress="if(event.key === 'Enter') sendMessage()"
+/>
+
+<button onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
